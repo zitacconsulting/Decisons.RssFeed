@@ -1,0 +1,11 @@
+{
+    "ModuleName": "Decisions",
+    "ModuleDependencies": null,
+    "Version": "1.0.0",
+    "RequiresLicense": false,
+    "Description": "This module adds steps to read and process RSS and Atom feeds",
+    "ImagePath": "./rss.svg",
+    "Installed": false,
+    "InstalledVersion": null,
+    "IsGithubModule": false
+}

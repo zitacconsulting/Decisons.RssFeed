@@ -1,0 +1,25 @@
+{
+    "Resources": {
+        "NoComponents": true,
+        "CoreServicesDlls": [
+            "./Decisions.RssFeed/bin/Decisions.RssFeed.Steps.dll"
+        ],
+        "ReferenceDlls": [
+            "./Decisions.RssFeed/bin/CodeHollow.FeedReader.dll"
+        ],
+        "CustomImages": [
+            "rss.svg"
+        ],
+        "CliDlls": null,
+        "WebPages": null,
+        "SilverlightDlls": null,
+        "AgentDlls": null,
+        "InstallScript": null,
+        "SqlScripts": null,
+        "ObjectsToImport": null,
+        "MsSqlScript": null
+    },
+    "Version": "1.0.0",
+    "ImagePath": "rss.svg",
+    "Description": "This module adds steps to read and process RSS and Atom feeds"
+}
